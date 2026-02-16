@@ -1,0 +1,24 @@
+[project]
+name = "time-series-forecast"
+version = "0.1.0"
+description = "This project is based on real world scenarios using adjusted data to preserve NDA agreements, but also be a proof of knowledge of ML and statistical applications in real world cases"
+authors = [
+    {name = "Daniel Iglesias"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy (>=2.4.2,<3.0.0)",
+    "pandas (>=3.0.0,<4.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "statsmodels (>=0.14.6,<0.15.0)",
+    "pmdarima (>=2.1.1,<3.0.0)",
+    "prophet (>=1.3.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
