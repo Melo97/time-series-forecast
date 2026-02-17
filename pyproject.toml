@@ -20,6 +20,8 @@ dependencies = [
     "mkdocs (>=1.6.1,<2.0.0)"
 ]
 
+[tool.poetry]
+package-mode = false   ← apenas isso aqui
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
