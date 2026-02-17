@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [tool.poetry]
-package-mode = false   ← apenas isso aqui
+package-mode = false
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
