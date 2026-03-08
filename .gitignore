@@ -174,3 +174,15 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# MLflow experiment tracking artifacts
+mlruns/
+
+# Serialized model artifacts
+*.pkl
+*.joblib
+*.pt
+*.h5
+
+# MkDocs generated site
+site/
