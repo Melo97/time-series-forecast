@@ -66,6 +66,7 @@ logging.basicConfig(
     format="%(asctime)s  %(levelname)-8s  %(message)s",
     datefmt="%Y-%m-%dT%H:%M:%S",
 )
+
 log = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
@@ -192,7 +193,7 @@ def _save_raw(region: str, data: dict, start_date: str, end_date: str, run_ts: s
     }
 
     with open(filename, "w", encoding="utf-8") as fh:
-        json.dump(payload, fh, indent=2)
+        json.dump( payload, fh, indent=2)
 
     log.info(f"[{region}] Saved {hours_stored} hours ({start_date} → {end_date}) → {filename.name}")
     return filename
